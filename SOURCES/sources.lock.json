@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "File-Remove-1.61.tar.gz",
+      "gost12": "84a462aeb1cfa48f5fd4e98bf60c6642b4264c3654855d43d586417343f5215e",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "File-Remove-1.61.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/S/SH/SHLOMIF/File-Remove-1.61.tar.gz",
+      "sha256": "fd857f585908fc503461b9e48b3c8594e6535766bc14beb17c90ba58d5dc4975",
+      "size": 26346,
+      "token": "https://cpan.metacpan.org/authors/id/S/SH/SHLOMIF/File-Remove-1.61.tar.gz",
+      "wanted": "File-Remove-1.61.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-File-Remove",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.61-1",
+    "name": "perl-File-Remove",
+    "release": "1",
+    "version": "1.61"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-File-Remove.spec",
+    "gost12": "df2b387c0b3a7d56d10baab1e2c463f82173a5718a5dc891f60c418bfd2b10b7",
+    "preprocessed_sha256": "735ae084faeb5fc13b5acd6b0339af82d7f204b0118857c427594af7a58ccd6e",
+    "sha256": "ea00e2ae9ea2ca32cbcc8e691554643bc6c9a72d59ab372cca2ce6fd00f55dc5"
+  }
+}

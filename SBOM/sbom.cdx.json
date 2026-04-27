@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/File-Remove"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-File-Remove",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-File-Remove"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.61-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ea00e2ae9ea2ca32cbcc8e691554643bc6c9a72d59ab372cca2ce6fd00f55dc5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e8a540a84ec70d2d88bed0c87f71a96011afbb86efdfc5070728b1f5c16853e8"
+        }
+      ],
+      "purl": "pkg:rpm/perl-File-Remove@1.61-1",
+      "type": "library",
+      "version": "1.61-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fd857f585908fc503461b9e48b3c8594e6535766bc14beb17c90ba58d5dc4975"
+        }
+      ],
+      "name": "File-Remove-1.61.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/S/SH/SHLOMIF/File-Remove-1.61.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "File-Remove-1.61.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/File-Remove"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-File-Remove",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-File-Remove"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.61-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ea00e2ae9ea2ca32cbcc8e691554643bc6c9a72d59ab372cca2ce6fd00f55dc5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e8a540a84ec70d2d88bed0c87f71a96011afbb86efdfc5070728b1f5c16853e8"
+        }
+      ],
+      "purl": "pkg:rpm/perl-File-Remove@1.61-1",
+      "type": "library",
+      "version": "1.61-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

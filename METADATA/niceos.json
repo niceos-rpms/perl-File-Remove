@@ -1,0 +1,100 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-file-remove:perl-file-remove:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "perl",
+      "perl(ExtUtils::MakeMaker)"
+    ],
+    "Requires": [
+      "perl"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-File-Remove@1.61-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "e8a540a84ec70d2d88bed0c87f71a96011afbb86efdfc5070728b1f5c16853e8",
+  "metadata_format": 2,
+  "package_dir": "perl-File-Remove",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-File-Remove.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "File-Remove-1.61.tar.gz",
+        "gost12": "84a462aeb1cfa48f5fd4e98bf60c6642b4264c3654855d43d586417343f5215e",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "File-Remove-1.61.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/S/SH/SHLOMIF/File-Remove-1.61.tar.gz",
+        "sha256": "fd857f585908fc503461b9e48b3c8594e6535766bc14beb17c90ba58d5dc4975",
+        "size": 26346,
+        "token": "https://cpan.metacpan.org/authors/id/S/SH/SHLOMIF/File-Remove-1.61.tar.gz",
+        "wanted": "File-Remove-1.61.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.61-1",
+    "gost12": "df2b387c0b3a7d56d10baab1e2c463f82173a5718a5dc891f60c418bfd2b10b7",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-File-Remove",
+    "preprocessed_sha256": "735ae084faeb5fc13b5acd6b0339af82d7f204b0118857c427594af7a58ccd6e",
+    "release": "1",
+    "sha256": "ea00e2ae9ea2ca32cbcc8e691554643bc6c9a72d59ab372cca2ce6fd00f55dc5",
+    "summary": "Remove files and directories",
+    "url": "https://metacpan.org/release/File-Remove",
+    "version": "1.61"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
